@@ -1,0 +1,15 @@
+## Welcome to the xAPI Video Community of Practice wiki!
+
+The xAPI Video Community of Practice has a Web conference 1st Tuesday of every month at 2:30am-3:30am US Eastern Time to actively work on the project.  If you would like to participate (or just "listen in") please join the Google Group at link below:
+
+## xAPI Video CoP Google Group
+
+* URL: https://groups.google.com/forum/#!members/xapi-video-cop
+
+## xAPI Video CoP Meeting Link
+
+* URL: https://join.me/nextsoftwaresolutions 
+
+
+
+## xAPI Video CoP Meeting Minutes
