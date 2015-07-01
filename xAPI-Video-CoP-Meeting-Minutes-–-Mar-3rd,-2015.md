@@ -34,7 +34,7 @@ A greater focus was on "Use Case #9 Video cued assessment - if user reaches a pa
 
 Patrick created a few wireframe mockups for this use case, which can be taken up as a possible project for boot camp. 
 
-
+![](https://groups.google.com/group/xapi-video-cop/attach/ba76ba64e8cc754/2015-03-06_0909.png?part=0.2&authuser=0)
 ![](https://groups.google.com/group/xapi-video-cop/attach/ba76ba64e8cc754/2015-03-06_0910.png?part=0.1&authuser=0)
 
 [Video CoP General Information Document](https://docs.google.com/document/d/14xRckVtlIbT-aUtGAKH5Uy5JpEjJRnI9rHIrHEFQPfY/edit#)
