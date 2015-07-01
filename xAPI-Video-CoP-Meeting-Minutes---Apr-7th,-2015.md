@@ -5,17 +5,17 @@ Recording of this meeting is available at https://www.youtube.com/watch?v=npXxbW
 
 **Attendees List**
 
-Pankaj Agrawal - Next Software Solutions
-Craig Wiggins - ADL
-Jason Haag - ADL
-Patrick Selby - LexisNexis
-Andrew Downes - Rustici
-Anthony Altieri - RedCross.org
-Dave Smith - Brindlewaye.com
-Laura Bunte - Stratagemnet.com
-Jonathen kevan - Hawaii.edu
-Janet Laane Effron - 4riversgroup.com
-Humera Shazia - Next Software Solutions
+* Pankaj Agrawal - Next Software Solutions
+* Craig Wiggins - ADL
+* Jason Haag - ADL
+* Patrick Selby - LexisNexis
+* Andrew Downes - Rustici
+* Anthony Altieri - RedCross.org
+* Dave Smith - Brindlewaye.com
+* Laura Bunte - Stratagemnet.com
+* Jonathen kevan - Hawaii.edu
+* Janet Laane Effron - 4riversgroup.com
+* Humera Shazia - Next Software Solutions
  
 Please let me know if I left anyone or made any mistake
 
