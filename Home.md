@@ -13,3 +13,5 @@ The xAPI Video Community of Practice has a Web conference 1st Tuesday of every m
 
 
 ## xAPI Video CoP Meeting Minutes
+* [[1. xAPI Video CoP Meeting Minutes – Jan 21st, 2015  |1. xAPI Video CoP Meeting Minutes – Jan 21st, 2015]]  
+
