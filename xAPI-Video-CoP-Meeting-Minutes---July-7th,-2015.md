@@ -21,7 +21,7 @@ It was agreed that heatmap data may or may not be part of statements. Its import
 
 It was understood that Video CoP should not decide visual presentation of reports, but can decide the data sent to the LRS. 
 
-* Resume *
+**Resume**
 
 It may be useful to know the point where a user left a video or close the player. It could be left to the content, however, can be included as a extra document/usecase of CoP.
 
