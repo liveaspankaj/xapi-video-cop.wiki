@@ -10,7 +10,7 @@ The xAPI Video Community of Practice has a Web conference 1st Tuesday of every m
 
 * URL: https://join.me/nextsoftwaresolutions 
 * Date: 1st Tue, Every Month
-* Time: 2:30 PM - 3:30 PM, US Eastern Time
+* Time: 3:00 PM - 4:00 PM, US Eastern Time
 
 
 
