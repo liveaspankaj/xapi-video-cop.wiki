@@ -20,6 +20,7 @@ This is a scratch pad document with general information, planning notes, suggest
 
 
 ## xAPI Video CoP Meeting Minutes
+* [[20. xAPI Video CoP Meeting Minutes – Nov 7th, 2016  |20. xAPI Video CoP Meeting Minutes – Nov 7th, 2016]]  
 * [[19. xAPI Video CoP Meeting Minutes – Oct 4th, 2016  |19. xAPI Video CoP Meeting Minutes – Oct 4th, 2016]]  
 * [[18. xAPI Video CoP Meeting Minutes – Sep 6th, 2016  |18. xAPI Video CoP Meeting Minutes – Sep 6th, 2016]]  
 * [[17. xAPI Video CoP Meeting Minutes – Aug 2nd, 2016  |17. xAPI Video CoP Meeting Minutes – Aug 2nd, 2016]]  
