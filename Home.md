@@ -52,5 +52,6 @@ This is a scratch pad document with general information, planning notes, suggest
 ## Special Thanks
 
 **Testing Support:** 
-[![BrowserStack](https://d3but80xmlhqzj.cloudfront.net/production/images/static/header/header-logo.svg = 100px)](https://www.browserstack.com)
+
+[<img src="http://nextsoftwaresolutions.com/wp-content/uploads/2017/06/browserstack.png" width="150">](https://www.browserstack.com) 
 
