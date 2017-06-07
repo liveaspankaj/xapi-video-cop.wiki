@@ -48,3 +48,9 @@ This is a scratch pad document with general information, planning notes, suggest
 * [[3. xAPI Video CoP Meeting Minutes – Mar 3rd, 2015  |3. xAPI Video CoP Meeting Minutes – Mar 3rd, 2015]]  
 * [[2. xAPI Video CoP Meeting Minutes – Feb 3rd, 2015  |2. xAPI Video CoP Meeting Minutes – Feb 3rd, 2015]]  
 * [[1. xAPI Video CoP Meeting Minutes – Jan 21st, 2015  |1. xAPI Video CoP Meeting Minutes – Jan 21st, 2015]]  
+
+## Special Thanks
+
+**Testing Support:** 
+[![BrowserStack](https://d3but80xmlhqzj.cloudfront.net/production/images/static/header/header-logo.svg = 100px)](https://www.browserstack.com)
+
