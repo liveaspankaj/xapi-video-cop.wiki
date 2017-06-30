@@ -25,7 +25,7 @@ This is a scratch pad document with general information, planning notes, suggest
 
 
 ## xAPI Video CoP Meeting Minutes
-* [[26. xAPI Video CoP Meeting Minutes – Jun 5th, 2017  |26. xAPI Video CoP Meeting Minutes – Jun 13th, 2017]]  
+* [[26. xAPI Video CoP Meeting Minutes – Jun 5th, 2017  |26. xAPI Video CoP Meeting Minutes – Jun 5th, 2017]]  
 * [[25. xAPI Video CoP Meeting Minutes – May 1st, 2017  |25. xAPI Video CoP Meeting Minutes – May 1st, 2017]]  
 * [[24. xAPI Video CoP Meeting Minutes – Mar 6th, 2017  |24. xAPI Video CoP Meeting Minutes – Mar 6th, 2017]]  
 * [[23. xAPI Video CoP Meeting Minutes – Feb 13th, 2017  |23. xAPI Video CoP Meeting Minutes – Feb 13th, 2017]]  
