@@ -8,7 +8,7 @@ The xAPI Video Community of Practice has a Web conference 1st Tuesday of every m
 
 ## xAPI Video CoP Meeting Link
 
-* URL: <TBD> on Google Group
+* URL: To be declared on Google Group
 * Date: 1st Tue, Every Month
 * Time: 3:00 PM - 4:00 PM, US Eastern Time
 
