@@ -9,7 +9,7 @@ The xAPI Video Community of Practice has a Web conference 1st Tuesday of every m
 ## xAPI Video CoP Meeting Link
 
 * URL: https://www.nextsoftwaresolutions.com/VideoCoPMeeting/
-* Date: 1st Tue, Every Month
+* Date: 1st Monday, Every Month
 * Time: 3:00 PM - 4:00 PM, US Eastern Time
 
 ## xAPI Video Profile (current draft)
