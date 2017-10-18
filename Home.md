@@ -4,7 +4,7 @@ The xAPI Video Community of Practice has a Web conference 1st Tuesday of every m
 
 ## xAPI Video CoP Google Group
 
-* URL: http://bit.ly/VideoCoPGroup
+* [URL](https://groups.google.com/forum/#!members/xapi-video-cop): http://bit.ly/VideoCoPGroup
 
 ## xAPI Video CoP Meeting Link
 
