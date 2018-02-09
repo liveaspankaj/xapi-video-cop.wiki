@@ -18,7 +18,7 @@ The xAPI Video Community of Practice has a Web conference 1st Monday of every mo
 <b>Downloads:</b> [PDF](https://www.gitbook.com/download/pdf/book/liveaspankaj/xapi-video-profile) | [Mobi](https://www.gitbook.com/download/mobi/book/liveaspankaj/xapi-video-profile) | [ePub](https://www.gitbook.com/download/epub/book/liveaspankaj/xapi-video-profile) 
 
 ## xAPI Video Profile - Proof of concept
-[Video JS] (https://github.com/jhaag75/xapi-videojs)
+[Video JS](https://github.com/jhaag75/xapi-videojs)
 
 ## xAPI Video CoP General Information
 
