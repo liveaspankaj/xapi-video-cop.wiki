@@ -12,13 +12,17 @@ The xAPI Video Community of Practice has a Web conference 1st Monday of every mo
 * Date: 1st Monday, Every Month
 * Time: 3:00 PM - 4:00 PM, US Eastern Time
 
-## xAPI Video Profile (current version)
+## xAPI Video Profile
+
+<b>Current Version:</b> xAPI Video Profile v1.0
+
 [Online Version](https://liveaspankaj.gitbooks.io/xapi-video-profile/content/SUMMARY.html)
 
 <b>Downloads:</b> [PDF](https://www.gitbook.com/download/pdf/book/liveaspankaj/xapi-video-profile) | [Mobi](https://www.gitbook.com/download/mobi/book/liveaspankaj/xapi-video-profile) | [ePub](https://www.gitbook.com/download/epub/book/liveaspankaj/xapi-video-profile) 
 
 ## xAPI Video Profile - Proof of concept
-[Video JS](https://github.com/jhaag75/xapi-videojs)
+[Demo: Video Profile Implementation](https://www.nextsoftwaresolutions.com/xapi-video-profile-demo/)
+[Demo Code: GitHub Video JS](https://github.com/jhaag75/xapi-videojs)
 
 ## xAPI Video CoP General Information
 
